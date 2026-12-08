@@ -23,18 +23,18 @@ Solid green: daily max · dashed blue: trailing 7-day average (appears once 7 da
 ## Stats
 
 <!-- stats:start -->
-**Days tracked:** 70 weather · 49 FX
+**Days tracked:** 71 weather · 50 FX
 
-- Average max temperature: **12.7 °C**
+- Average max temperature: **12.6 °C**
 - Warmest day: **26.2 °C** · Coldest max: **0.6 °C**
-- Last 7 days vs. the 7 before (avg max): **7.7 °C** vs. 2.6 °C (+5.0 °C)
-- Total rain: **192.2 mm** · Dry days: **27**
+- Last 7 days vs. the 7 before (avg max): **8.0 °C** vs. 2.1 °C (+5.9 °C)
+- Total rain: **192.2 mm** · Dry days: **28**
 - Coldest night: **-4.8 °C** on 2026-11-27
 - First frost: **-1.2 °C** on 2026-11-10
-- First frost-risk night (min below 3 °C): **1.6 °C** on 2026-11-06 (week 45), 19 such nights so far
+- First frost-risk night (min below 3 °C): **1.6 °C** on 2026-11-06 (week 45), 20 such nights so far
 - Warmest night: **17.8 °C** on 2026-09-30
 - Largest day/night range: **13.4 °C** on 2026-09-25
-- Sunniest day: **11.1 h** on 2026-09-25 · Average sunshine: **6.4 h/day**
+- Sunniest day: **11.1 h** on 2026-09-25 · Average sunshine: **6.3 h/day**
 - Wettest day: **28.7 mm** on 2026-10-23
 - Wettest day's share of all rain: **15%** (28.7 mm on 2026-10-23)
 - Share of rain from the 3 wettest days: **36%** (2026-10-23 28.7 mm, 2026-11-17 20.7 mm, 2026-10-24 20.4 mm)
@@ -57,36 +57,36 @@ Solid green: daily max · dashed blue: trailing 7-day average (appears once 7 da
 - Mildest nights by weekday: **Wednesday** (7.6 °C average min over 10 days)
 - Coldest days by weekday: **Saturday** (11.3 °C average max over 11 days)
 - Widest day/night range by weekday: **Tuesday** (8.3 °C average max − min over 9 days)
-- Day/night range by week: 8.9 → 9.0 → 7.8 → 5.0 → 5.5 → 5.8 → 6.1 → 6.9 → 5.5 → 2.8 °C; latest week (2026-11-29 → 2026-12-05) **2.8 °C** vs. 8.9 °C in the first, narrowing
-- Sunshine by week: 8.6 → 8.8 → 8.9 → 5.7 → 6.8 → 5.3 → 6.4 → 3.5 → 7.3 → 0.5 h/day; latest week (2026-11-29 → 2026-12-05) **0.5 h/day** vs. 8.6 h in the first, darker
-- Sunshine as share of daylight by week: 74% → 79% → 84% → 56% → 70% → 57% → 72% → 40% → 87% → 6%; latest week (2026-11-29 → 2026-12-05) **6%** of possible sun vs. 74% in the first, cloudier
-- Nights by week (avg min): 13.2 → 9.7 → 9.4 → 8.0 → 7.8 → 4.1 → 2.3 → 3.0 → -2.9 → 4.8 °C; latest week (2026-11-29 → 2026-12-05) **4.8 °C** vs. 13.2 °C in the first, colder
-- Frost-risk nights by week (min below 3 °C): 0 → 0 → 0 → 0 → 0 → 2 → 4 → 5 → 7 → 1; latest week (2026-11-29 → 2026-12-05) **1 of 5 nights**
-- Frost nights by week (min below 0 °C): 0 → 0 → 0 → 0 → 0 → 0 → 1 → 0 → 7 → 0; latest week (2026-11-29 → 2026-12-05) **0 of 5 nights** vs. 1 frost-risk
-- Dry days by weekday: Mon 4/9 · Tue 2/9 · Wed 4/10 · Thu 3/10 · Fri 5/11 · Sat 6/11 · Sun 3/10
-- Weekend vs. weekday rain: **3.0 mm/day** over 21 weekend days vs. 2.6 mm/day over 49 weekdays
-- Weekend vs. weekday sunshine: **6.8 h/day** over 21 weekend days vs. 6.3 h/day over 49 weekdays
-- Weekend vs. weekday max temperature: **11.7 °C** over 21 weekend days vs. 13.1 °C over 49 weekdays (-1.4 °C)
-- Weekend vs. weekday night (min) temperature: **5.3 °C** over 21 weekend days vs. 6.4 °C over 49 weekdays (-1.2 °C)
-- Rain vs. sunshine correlation: **r = -0.28**
+- Day/night range by week: 9.8 → 9.9 → 8.2 → 6.9 → 4.4 → 5.6 → 6.3 → 6.9 → 6.3 → 4.8 → 2.9 °C; latest week (2026-12-01 → 2026-12-07) **2.9 °C** vs. 9.8 °C in the first, narrowing
+- Sunshine by week: 8.8 → 9.2 → 8.9 → 7.4 → 6.0 → 5.3 → 6.9 → 5.6 → 4.7 → 5.8 → 0.5 h/day; latest week (2026-12-01 → 2026-12-07) **0.5 h/day** vs. 8.8 h in the first, darker
+- Sunshine as share of daylight by week: 75% → 81% → 81% → 70% → 59% → 55% → 75% → 63% → 55% → 70% → 6%; latest week (2026-12-01 → 2026-12-07) **6%** of possible sun vs. 75% in the first, cloudier
+- Nights by week (avg min): 11.8 → 11.9 → 9.1 → 9.7 → 8.5 → 7.0 → 3.3 → 1.5 → 2.2 → -2.6 → 5.1 °C; latest week (2026-12-01 → 2026-12-07) **5.1 °C** vs. 11.8 °C in the first, colder
+- Frost-risk nights by week (min below 3 °C): 0 → 0 → 0 → 0 → 0 → 0 → 3 → 5 → 5 → 6 → 1; latest week (2026-12-01 → 2026-12-07) **1 of 5 nights**
+- Frost nights by week (min below 0 °C): 0 → 0 → 0 → 0 → 0 → 0 → 0 → 1 → 2 → 5 → 0; latest week (2026-12-01 → 2026-12-07) **0 of 5 nights** vs. 1 frost-risk
+- Dry days by weekday: Mon 5/10 · Tue 2/9 · Wed 4/10 · Thu 3/10 · Fri 5/11 · Sat 6/11 · Sun 3/10
+- Weekend vs. weekday rain: **3.0 mm/day** over 21 weekend days vs. 2.6 mm/day over 50 weekdays
+- Weekend vs. weekday sunshine: **6.8 h/day** over 21 weekend days vs. 6.2 h/day over 50 weekdays
+- Weekend vs. weekday max temperature: **11.7 °C** over 21 weekend days vs. 12.9 °C over 50 weekdays (-1.3 °C)
+- Weekend vs. weekday night (min) temperature: **5.3 °C** over 21 weekend days vs. 6.4 °C over 50 weekdays (-1.1 °C)
+- Rain vs. sunshine correlation: **r = -0.26**
 
 Last 7 days (Breda):
 
 | Date | Max °C | Min °C | Rain mm | Sun h |
 |---|---|---|---|---|
+| 2026-12-07 | 5.5 | 2.5 | 0.0 | 0.0 |
 | 2026-12-05 | 7.0 | 4.9 | 0.0 | 0.11 |
 | 2026-12-04 | 8.6 | 5.9 | 0.1 | 0.05 |
 | 2026-12-03 | 10.0 | 6.4 | 0.1 | 0.0 |
 | 2026-12-02 | 9.0 | 5.8 | 0.9 | 2.31 |
 | 2026-11-29 | 3.7 | 1.1 | 8.2 | 0.0 |
 | 2026-11-28 | 2.6 | -3.7 | 0.0 | 6.33 |
-| 2026-11-27 | 1.0 | -4.8 | 0.0 | 7.61 |
 
-Latest EUR rates (2026-12-04): USD 1.0801 · GBP 0.83413 · CHF 0.9223 · TRY 55.082
+Latest EUR rates (2026-12-07): USD 1.0865 · GBP 0.8367 · CHF 0.9259 · TRY 55.4345
 
-Change vs. 2026-12-03: USD -0.24% · GBP +0.02% · CHF +0.39% · TRY -0.02%
+Change vs. 2026-12-04: USD +0.59% · GBP +0.31% · CHF +0.39% · TRY +0.64%
 
-Change since tracking started (2026-09-25): USD -5.28% · GBP -3.06% · CHF -2.35% · TRY -1.28%
+Change since tracking started (2026-09-25): USD -4.72% · GBP -2.76% · CHF -1.97% · TRY -0.65%
 
 Biggest single-day move since tracking started: CHF -1.67% on 2026-10-02
 
@@ -97,20 +97,20 @@ Best and worst 5-business-day move:
 - CHF: best **+1.52%** (2026-11-25 → 2026-12-04) · worst **-1.78%** (2026-09-30 → 2026-10-07)
 - TRY: best **+1.58%** (2026-10-28 → 2026-11-04) · worst **-1.64%** (2026-11-10 → 2026-11-17)
 
-Realised volatility (std. dev. of daily moves, 48 moves): USD 0.35% · GBP 0.18% · CHF 0.42% · TRY 0.35%
+Realised volatility (std. dev. of daily moves, 49 moves): USD 0.36% · GBP 0.19% · CHF 0.42% · TRY 0.36%
 
-10-move volatility, first window → latest: USD 0.41% → 0.38% (steady) · GBP 0.21% → 0.17% (calmer) · CHF 0.63% → 0.57% (calmer) · TRY 0.39% → 0.36% (steady)
+10-move volatility, first window → latest: USD 0.41% → 0.43% (steady) · GBP 0.21% → 0.17% (calmer) · CHF 0.63% → 0.58% (steady) · TRY 0.39% → 0.41% (steady)
 
-Calmest → choppiest over the latest 10 moves: GBP 0.17% < TRY 0.36% < USD 0.38% < CHF 0.57% (calmest: **GBP**)
+Calmest → choppiest over the latest 10 moves: GBP 0.17% < TRY 0.41% < USD 0.43% < CHF 0.58% (calmest: **GBP**)
 
 Longest calm USD stretch (no daily move above 0.5%): **20 business days** (2026-10-07 → 2026-11-03)
 
 Weekend gaps vs. weekdays (avg absolute move):
 
-- USD: **0.33%** over 10 gaps vs. 0.29% over 38 weekday moves (about the same)
-- GBP: **0.19%** over 10 gaps vs. 0.14% over 38 weekday moves (gaps larger)
-- CHF: **0.24%** over 10 gaps vs. 0.32% over 38 weekday moves (gaps smaller)
-- TRY: **0.27%** over 10 gaps vs. 0.28% over 38 weekday moves (about the same)
+- USD: **0.35%** over 11 gaps vs. 0.29% over 38 weekday moves (gaps larger)
+- GBP: **0.20%** over 11 gaps vs. 0.14% over 38 weekday moves (gaps larger)
+- CHF: **0.26%** over 11 gaps vs. 0.32% over 38 weekday moves (gaps smaller)
+- TRY: **0.31%** over 11 gaps vs. 0.28% over 38 weekday moves (about the same)
 
 <!-- stats:end -->
 
