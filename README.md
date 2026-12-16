@@ -57,7 +57,7 @@ Solid green: daily max · dashed blue: trailing 7-day average (appears once 7 da
 - Mildest nights by weekday: **Wednesday** (7.3 °C average min over 11 days)
 - Coldest days by weekday: **Saturday** (10.9 °C average max over 12 days)
 - Widest day/night range by weekday: **Tuesday** (7.3 °C average max − min over 11 days)
-- Day/night range by week: 10.0 → 9.9 → 7.7 → 6.8 → 4.6 → 5.3 → 6.9 → 7.3 → 5.4 → 4.5 → 2.9 → 4.4 °C; latest week (2026-12-09 → 2026-12-15) **4.4 °C** vs. 10.0 °C in the first, narrowing
+- Day/night range by week: 10.0 → 9.9 → 7.7 → 6.8 → 4.6 → 5.3 → 6.9 → 7.3 → 5.4 → 4.5 → 2.9 → 4.3 °C; latest week (2026-12-09 → 2026-12-15) **4.3 °C** vs. 10.0 °C in the first, narrowing
 - Sunshine by week: 9.2 → 9.3 → 8.0 → 7.6 → 5.4 → 5.6 → 7.4 → 4.8 → 5.5 → 5.3 → 0.4 → 2.2 h/day; latest week (2026-12-09 → 2026-12-15) **2.2 h/day** vs. 9.2 h in the first, darker
 - Sunshine as share of daylight by week: 78% → 82% → 74% → 73% → 54% → 58% → 81% → 55% → 65% → 64% → 5% → 28%; latest week (2026-12-09 → 2026-12-15) **28%** of possible sun vs. 78% in the first, cloudier
 - Nights by week (avg min): 12.5 → 11.2 → 9.5 → 8.6 → 9.0 → 6.4 → 2.4 → 1.8 → 1.5 → -2.4 → 4.4 → 5.5 °C; latest week (2026-12-09 → 2026-12-15) **5.5 °C** vs. 12.5 °C in the first, colder
@@ -74,7 +74,7 @@ Last 7 days (Breda):
 
 | Date | Max °C | Min °C | Rain mm | Sun h |
 |---|---|---|---|---|
-| 2026-12-15 | 11.4 | 8.7 | 0.0 | 0.0 |
+| 2026-12-15 | 11.4 | 8.8 | 0.0 | 0.0 |
 | 2026-12-14 | 11.0 | 6.3 | 0.9 | 0.0 |
 | 2026-12-12 | 6.5 | 3.5 | 0.2 | 3.26 |
 | 2026-12-11 | 8.0 | 3.7 | 1.8 | 7.0 |
